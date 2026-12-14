@@ -4,21 +4,26 @@ A plain HTML, CSS and JavaScript website. There is no build step.
 
 ## Files
 
-- `index.html` is the page
-- `css/style.css` is the design
-- `js/main.js` is the language switch (English and German) and the application form
-- `favicon.svg` is the browser tab icon
-- `_headers` adds security settings when the site runs on Cloudflare
+- `index.html` — main page (home + all sections)
+- `style.css` — design
+- `main.js` — language switch (English / German) and application form
+- `favicon.svg` — browser tab icon
+- `_headers` — security headers for Cloudflare Pages
+
+## Roster structure
+
+- **Team (main roster)**: Sankidd, Nickabii, Smoufo
+- **Academy**: Marre, Roze, Th3ben
+- **Staff**: Kellerbs, CroWw, Abdzz, Garz, Abii, Rxzyyyy
 
 ## Publish on Cloudflare Pages
 
-1. Put these files in a GitHub repository (branch `main`).
-2. In Cloudflare, go to Workers & Pages, create a Pages project and connect the repository.
-3. Use these settings:
+1. Files live in this repository (branch `main`).
+2. Cloudflare Pages project connected to the repo.
+3. Settings:
    - Production branch: `main`
    - Build command: `exit 0`
    - Build output directory: `/`
-4. Select Save and Deploy.
-5. Open the project's Custom domains tab and add your domain.
+4. Custom domain: `exoria.win`
 
-Every change you commit to `main` is published automatically.
+Every push to `main` deploys automatically.
