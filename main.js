@@ -1,32 +1,38 @@
 var f=document.getElementById("f"),fm=document.getElementById("fm");
-f.addEventListener("submit",function(e){e.preventDefault();
+if(f){f.addEventListener("submit",function(e){e.preventDefault();
 var d=new FormData(f),L=[["In-game name","ign"],["Player tag","tag"],["Rank","rank"],["Age","age"],["Continent","cont"],["Weekly availability","av"],["Short intro","intro"]];
 var b=L.map(function(x){return x[0]+": "+d.get(x[1])}).join("\n");
 var a=document.createElement("a");
 a.href="mailto:ExoriaPrimeEsports@gmail.com?subject="+encodeURIComponent("Exoria player application")+"&body="+encodeURIComponent(b);
 a.click();
-fm.textContent=tr("Your email app should open with your application ready to send. If it doesn’t, email us at ExoriaPrimeEsports@gmail.com.");});
+fm.textContent=tr("Your email app should open with your application ready to send. If it doesn’t, email us at ExoriaPrimeEsports@gmail.com.");});}
 
 (function(){
 var D={"__title":"Exoria Esports | Wo Potenzial zu Gold wird",
+"__desc":"Exoria ist eine Brawl-Stars-Esports-Organisation. Tritt unserer Community bei, lerne das Team kennen und bewirb dich.",
 "Matches":"Spiele","Join us":"Mitmachen","Join our Discord":"Tritt unserem Discord bei",
 "Where potential becomes gold.":"Wo Potenzial zu Gold wird.",
-"Exoria is a Brawl Stars esports organisation, founded on 1 November 2026. We help players reach their highest potential, and we are building toward becoming the greatest organisation in the game.":"Exoria ist eine Esports-Organisation für Brawl Stars, gegründet am 1. November 2026. Wir helfen Spielern, ihr höchstes Potenzial zu erreichen, und arbeiten darauf hin, die größte Organisation im Spiel zu werden.",
+"Exoria is a Swiss-founded Brawl Stars esports organisation by Kellerbs. We strive to become the best and achieve glory. Built by players, for players.":"Exoria ist eine in der Schweiz gegründete Brawl-Stars-Esports-Organisation von Kellerbs. Wir streben danach, die Besten zu werden und Ruhm zu erreichen. Von Spielern, für Spieler.",
 "Meet the team":"Lerne das Team kennen","Next official match: Soon":"Nächstes offizielles Match: Bald","Dates are announced on Discord first.":"Termine geben wir zuerst auf Discord bekannt.",
-"The team":"Das Team","Three players and our founder and coach, all working toward the same goal: the highest level we can reach together.":"Drei Spieler sowie unser Gründer und Coach, die alle auf dasselbe Ziel hinarbeiten: das höchste Niveau, das wir gemeinsam erreichen können.",
-"Flex player":"Flex-Spieler","Aggro player":"Aggro-Spieler","Founder and Coach":"Gründer und Coach","Sweden":"Schweden","Austria":"Österreich","From Singapore, based in Switzerland":"Aus Singapur, lebt in der Schweiz",
+"The team":"Das Team","Our main roster. Three players working toward the highest level we can reach together.":"Unser Hauptkader. Drei Spieler, die gemeinsam das höchste Niveau anstreben.",
+"Academy":"Akademie","Developing talent. Future main-roster candidates.":"Talentförderung. Künftige Kandidaten für den Hauptkader.",
+"Staff":"Staff","The people who build and run Exoria.":"Die Menschen, die Exoria aufbauen und leiten.",
+"Player":"Spieler","Flex":"Flex","Aggro":"Aggro","Filler":"Filler",
+"Founder and owner":"Gründer und Eigentümer","Coach and manager":"Coach und Manager","Analyst":"Analyst","CEO":"CEO","Founder":"Gründer",
+"Sweden":"Schweden","Austria":"Österreich","Ukraine":"Ukraine","Germany":"Deutschland","France":"Frankreich","Spain":"Spanien","Kosovo":"Kosovo","Greece":"Griechenland",
+"From Singapore, based in Switzerland":"Aus Singapur, lebt in der Schweiz","Germany / France":"Deutschland / Frankreich",
 "Exoria is built around the people who cheer us on. Come chat, watch and grow with us.":"Exoria lebt von den Menschen, die uns anfeuern. Chatte, schau zu und wachse mit uns.",
 "Join the Exoria community":"Werde Teil der Exoria-Community","Talk with the team, get announcements first and be there for our first official matches.":"Sprich mit dem Team, erfahre Neuigkeiten zuerst und sei bei unseren ersten offiziellen Matches dabei.",
 "Follow us":"Folge uns","Highlights and streams: Soon":"Highlights und Streams: Bald","News":"Neuigkeiten","1 Nov 2026":"1. Nov. 2026","Exoria is founded.":"Exoria wird gegründet.","First official matches.":"Erste offizielle Matches.","First merch collection.":"Erste Merch-Kollektion.","Soon":"Bald",
-"Our first official fixtures will appear here as soon as they are confirmed.":"Unsere ersten offiziellen Spiele erscheinen hier, sobald sie bestätigt sind.","First official match":"Erstes offizielles Match","Opponent and tournament to be announced":"Gegner und Turnier werden noch bekannt gegeben","So far":"Bisher","Many scrim wins against many different tD teams":"Viele Scrim-Siege gegen viele verschiedene tD-Teams","Winning":"Siegreich",
+"Our first official fixtures will appear here as soon as they are confirmed.":"Unsere ersten offiziellen Spiele erscheinen hier, sobald sie bestätigt sind.","First official match":"Erstes offizielles Match","Opponent and tournament to be announced":"Gegner und Turnier werden noch bekannt gegeben","So far":"Bisher","Many scrim wins against many different top teams":"Viele Scrim-Siege gegen viele verschiedene Top-Teams","Winning":"Siegreich",
 "Our first collection is in design and will ship across Europe when our Shopify store opens. Choose anything you’d wear and we’ll email you when it drops.":"Unsere erste Kollektion ist in Arbeit und wird in ganz Europa versendet, sobald unser Shopify-Shop öffnet. Wähle, was du tragen würdest, und wir melden uns per E-Mail, sobald es erscheint.",
 "Pro jersey":"Pro-Trikot","Black match jersey with a gold crest on the chest.":"Schwarzes Match-Trikot mit goldenem Wappen auf der Brust.","Crest hoodie":"Wappen-Hoodie","Heavyweight black hoodie with a large gold crest.":"Schwerer schwarzer Hoodie mit großem goldenem Wappen.","Crest tee":"Wappen-T-Shirt","Charcoal cotton tee with a small gold crest.":"Anthrazitfarbenes Baumwoll-Shirt mit kleinem goldenem Wappen.","Bronze cap":"Bronze-Cap","Adjustable cap with an embroidered gold crest.":"Verstellbare Cap mit gesticktem goldenem Wappen.","Finger sleeves":"Fingerhüllen","Breathable black sleeves for sweat-free, smooth swipes.":"Atmungsaktive schwarze Hüllen für schweißfreies, flüssiges Wischen.","Sticker pack":"Sticker-Set","Six gold crest stickers for your gear and setup.":"Sechs goldene Wappen-Sticker für dein Equipment und Setup.","Notify me":"Benachrichtige mich",
 "Play for Exoria":"Spiele für Exoria","Tell us about yourself. The button below opens an email in your own email app, so you can check it before you send it. Applicants under 18 need a parent or guardian’s permission.":"Erzähl uns von dir. Der Button unten öffnet eine E-Mail in deiner eigenen E-Mail-App, damit du sie vor dem Senden prüfen kannst. Bewerber unter 18 brauchen die Erlaubnis eines Elternteils oder Erziehungsberechtigten.",
 "In-game name":"Ingame-Name","Player tag":"Spieler-Tag","Rank":"Rang","Age":"Alter","Continent":"Kontinent","Choose one":"Bitte wählen","Europe":"Europa","Asia":"Asien","North America":"Nordamerika","South America":"Südamerika","Africa":"Afrika","Oceania":"Ozeanien","Weekly availability":"Wöchentliche Verfügbarkeit","Short intro":"Kurze Vorstellung","For example, Masters":"Zum Beispiel Masters","For example, 15 hours, evenings":"Zum Beispiel 15 Stunden, abends",
-"I’m 18 or older, or a parent or guardian has agreed to my application. I have read the":"Ich bin mindestens 18 Jahre alt oder ein Elternteil bzw. Erziehungsberechtigter hat meiner Bewerbung zugestimmt. Ich habe die","privacy policy":"Datenschutzerklärung",".":" gelesen.","Prepare my application":"Bewerbung vorbereiten",
+"I’m 18 or older, or a parent or guardian has agreed to my application. I have read the":"Ich bin mindestens 18 Jahre alt oder ein Elternteil bzw. Erziehungsberechtigter hat meiner Bewerbung zugestimmt. Ich habe die","privacy policy":"Datenschutzerklärung",". ":" gelesen. ","Prepare my application":"Bewerbung vorbereiten",
 "Your email app should open with your application ready to send. If it doesn’t, email us at ExoriaPrimeEsports@gmail.com.":"Deine E-Mail-App sollte sich mit deiner fertigen Bewerbung öffnen. Falls nicht, schreib uns an ExoriaPrimeEsports@gmail.com.",
 "Partner with us":"Werde Partner","We expect to confirm two to three partners soon. Here is what we can offer.":"Wir erwarten, bald zwei bis drei Partner zu bestätigen. Das können wir bieten.","Social reach":"Social-Media-Reichweite","Features across our YouTube, Instagram, X and TikTok.":"Präsenz auf unserem YouTube, Instagram, X und TikTok.","Stream viewers":"Stream-Zuschauer","Your brand in front of our live audience on match days.":"Deine Marke vor unserem Live-Publikum an Spieltagen.","Event visibility":"Sichtbarkeit bei Events","Presence at the tournaments and events we play.":"Präsenz bei den Turnieren und Events, an denen wir teilnehmen.","Get in touch":"Kontakt aufnehmen",
-"Privacy and security":"Datenschutz und Sicherheit","Last updated 6 December 2026.":"Zuletzt aktualisiert am 6. Dezember 2026.",
+"Privacy and security":"Datenschutz und Sicherheit","Last updated 14 December 2026.":"Zuletzt aktualisiert am 14. Dezember 2026.",
 "Who we are":"Wer wir sind","Exoria is an esports team and is not yet a registered organisation. Contact us at ExoriaPrimeEsports@gmail.com.":"Exoria ist ein Esports-Team und noch keine eingetragene Organisation. Kontakt: ExoriaPrimeEsports@gmail.com.",
 "What this website collects":"Was diese Website erfasst","Nothing automatically. There are no cookies, analytics, ads, embedded videos, external fonts or external scripts.":"Automatisch nichts. Es gibt keine Cookies, Analysen, Werbung, eingebetteten Videos, externen Schriftarten oder externen Skripte.",
 "Applications":"Bewerbungen","The application form sends nothing to a server. It opens an email in your own email app, and you decide whether to send it. If you do, we use your details only to assess your application and reply to you, and we delete unsuccessful applications within 6 months. Applicants under 18 need a parent or guardian’s permission.":"Das Bewerbungsformular sendet nichts an einen Server. Es öffnet eine E-Mail in deiner eigenen E-Mail-App, und du entscheidest, ob du sie abschickst. Wenn ja, nutzen wir deine Angaben nur, um deine Bewerbung zu prüfen und dir zu antworten, und wir löschen erfolglose Bewerbungen innerhalb von 6 Monaten. Bewerber unter 18 brauchen die Erlaubnis eines Elternteils oder Erziehungsberechtigten.",
@@ -34,22 +40,37 @@ var D={"__title":"Exoria Esports | Wo Potenzial zu Gold wird",
 "Your rights":"Deine Rechte","You can ask us to show, correct or delete your information at any time by email. If you live in the EU, the EEA, Switzerland or the UK, you can also complain to your local data protection authority.":"Du kannst uns jederzeit per E-Mail bitten, deine Daten anzuzeigen, zu berichtigen oder zu löschen. Wenn du in der EU, im EWR, in der Schweiz oder im Vereinigten Königreich lebst, kannst du dich außerdem bei deiner örtlichen Datenschutzbehörde beschweren.",
 "Other websites":"Andere Websites","Discord, YouTube, Instagram, X, TikTok and Shopify have their own privacy policies, which we don’t control.":"Discord, YouTube, Instagram, X, TikTok und Shopify haben eigene Datenschutzerklärungen, auf die wir keinen Einfluss haben.",
 "Security":"Sicherheit","This site has no logins, database or payments. When our store opens, payments will be handled by secure checkout. Exoria staff will never ask for your password or payment details, and real announcements only come from the channels linked on this page. If someone pretends to be Exoria elsewhere, tell us.":"Diese Website hat weder Logins noch Datenbank oder Zahlungen. Wenn unser Shop öffnet, laufen Zahlungen über einen sicheren Checkout. Das Exoria-Team fragt nie nach deinem Passwort oder deinen Zahlungsdaten, und echte Ankündigungen kommen nur über die auf dieser Seite verlinkten Kanäle. Wenn sich jemand anderswo als Exoria ausgibt, sag uns Bescheid.",
-"© 2026 Exoria Esports. Brawl Stars is a trademark of Supercell. Exoria Esports is not affiliated with or endorsed by Supercell.":"© 2026 Exoria Esports. Brawl Stars ist eine Marke von Supercell. Exoria Esports ist weder mit Supercell verbunden noch von Supercell unterstützt."};
-var cur="en",M=new Map(),lg=document.getElementById("lg"),T0=document.title;
+"© 2026 Exoria Esports. Brawl Stars is a trademark of Supercell. Exoria Esports is not affiliated with or endorsed by Supercell.":"© 2026 Exoria Esports. Brawl Stars ist eine Marke von Supercell. Exoria Esports ist weder mit Supercell verbunden noch von Supercell unterstützt.",
+"Our story":"Unsere Geschichte","Team":"Team","Community":"Community","Merch":"Merch","Staff":"Staff","Academy":"Akademie"};
+var cur="en",M=new Map(),lg=document.getElementById("lg"),T0=document.title,MD0=document.querySelector('meta[name="description"]'),OG0=document.querySelector('meta[property="og:title"]'),OGD0=document.querySelector('meta[property="og:description"]'),TW0=document.querySelector('meta[name="twitter:title"]'),TWD0=document.querySelector('meta[name="twitter:description"]');
 window.tr=function(s){return cur==="de"&&D[s]||s};
-function set(l){cur=l;document.documentElement.lang=l;fm.textContent="";
+function set(l){cur=l;document.documentElement.lang=l;if(fm)fm.textContent="";
 var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n,L=[];
 while(n=w.nextNode())L.push(n);
-L.forEach(function(n){var p=n.parentNode;if(p.tagName==="SCRIPT"||p.id==="lg"||p.tagName==="text")return;
+L.forEach(function(n){var p=n.parentNode;if(!p||p.tagName==="SCRIPT"||p.id==="lg"||p.tagName==="text"||p.closest("svg"))return;
 var o=M.get(n);if(o===undefined){o=n.nodeValue;M.set(n,o)}
 var t=o.replace(/\s+/g," ").trim();if(!t)return;
 if(l==="en"){n.nodeValue=o;return}
 var r=D[t]||(t.indexOf("Favourite brawler: ")===0?"Lieblingsbrawler: "+t.slice(19):t);
 n.nodeValue=o.match(/^\s*/)[0]+r+o.match(/\s*$/)[0]});
 document.querySelectorAll("[placeholder]").forEach(function(e){if(!e.dataset.en)e.dataset.en=e.placeholder;e.placeholder=l==="de"&&D[e.dataset.en]||e.dataset.en});
-document.title=l==="de"?D.__title:T0;lg.textContent=l==="de"?"English":"Deutsch";
+document.title=l==="de"?D.__title:T0;
+if(MD0)MD0.content=l==="de"?D.__desc:MD0.dataset.en||MD0.content;
+if(OG0)OG0.content=l==="de"?D.__title:OG0.dataset.en||OG0.content;
+if(OGD0)OGD0.content=l==="de"?D.__desc:OGD0.dataset.en||OGD0.content;
+if(TW0)TW0.content=l==="de"?D.__title:TW0.dataset.en||TW0.content;
+if(TWD0)TWD0.content=l==="de"?D.__desc:TWD0.dataset.en||TWD0.content;
+lg.textContent=l==="de"?"English":"Deutsch";
+lg.setAttribute("aria-label",l==="de"?"Switch language to English":"Switch language to German");
+lg.setAttribute("aria-pressed",l==="de"?"true":"false");
 try{localStorage.setItem("xl",l)}catch(e){}}
 lg.onclick=function(){set(cur==="de"?"en":"de")};
+if(MD0&&!MD0.dataset.en)MD0.dataset.en=MD0.content;
+if(OG0&&!OG0.dataset.en)OG0.dataset.en=OG0.content;
+if(OGD0&&!OGD0.dataset.en)OGD0.dataset.en=OGD0.content;
+if(TW0&&!TW0.dataset.en)TW0.dataset.en=TW0.content;
+if(TWD0&&!TWD0.dataset.en)TWD0.dataset.en=TWD0.content;
 var s="en";try{s=localStorage.getItem("xl")||"en"}catch(e){}
 if(s==="de")set("de");
+else{lg.setAttribute("aria-label","Switch language to German");lg.setAttribute("aria-pressed","false")}
 })();
