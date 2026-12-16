@@ -8,6 +8,9 @@ A plain HTML, CSS and JavaScript website. There is no build step.
 - `style.css` — design
 - `main.js` — language switch (English / German) and application form
 - `favicon.svg` — browser tab icon
+- `404.html` — branded not-found page
+- `robots.txt` and `sitemap.xml` — search engine files
+- `og.jpg` — link preview image for Discord, X and others (1200 x 630)
 - `_headers` — security headers for Cloudflare Pages
 
 ## Roster structure
